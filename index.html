@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MGNREGA District Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📊 MGNREGA District Dashboard</h1>
+    <p class="subtitle">Understand your district’s performance in one click</p>
+  </header>
+
+  <main>
+    <section class="location">
+      <h2>📍 Your District</h2>
+      <div class="location-box">
+        <p id="districtName">Detecting your location...</p>
+        <select id="districtSelect">
+          <option value="">Select District</option>
+          <option value="Bhopal">Bhopal</option>
+          <option value="Indore">Indore</option>
+          <option value="Gwalior">Gwalior</option>
+          <option value="Jabalpur">Jabalpur</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="stats">
+      <h2>📅 Current Month Snapshot</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>👨‍🌾 People Employed</h3>
+          <p id="peopleCount">--</p>
+        </div>
+        <div class="card">
+          <h3>💰 Total Wages Paid</h3>
+          <p id="wagesPaid">--</p>
+        </div>
+        <div class="card">
+          <h3>🧱 Workdays Generated</h3>
+          <p id="workdays">--</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chart">
+      <h2>📈 Past Performance</h2>
+      <canvas id="trendChart"></canvas>
+    </section>
+
+    <section class="compare">
+      <h2>⚖️ District vs State Average</h2>
+      <div class="compare-bar">
+        <div class="district-bar" id="districtBar">Your District</div>
+        <div class="state-bar" id="stateBar">State Avg</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>🌐 Data Source: MGNREGA API | Designed for citizens of India 🇮🇳</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
